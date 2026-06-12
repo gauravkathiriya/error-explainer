@@ -1,0 +1,49 @@
+{
+  "name": "error-explainer",
+  "version": "1.0.0",
+  "description": "Transforms cryptic JavaScript/TypeScript error messages into human-readable explanations with actionable fix suggestions.",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --experimental-vm-modules dist/index.js"
+  },
+  "keywords": [
+    "error",
+    "debug",
+    "typescript",
+    "javascript",
+    "developer-tools",
+    "error-handling",
+    "beginner-friendly",
+    "ai-ide",
+    "error-explainer",
+    "dx"
+  ],
+  "author": "Gaurav Kathiriya",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gauravkathiriya/error-explainer"
+  },
+  "bugs": {
+    "url": "https://github.com/gauravkathiriya/error-explainer/issues"
+  },
+  "homepage": "https://www.npmjs.com/package/error-explainer",
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
